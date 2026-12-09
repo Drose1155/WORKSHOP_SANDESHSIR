@@ -1,0 +1,18 @@
+Workshop 4 - written / manual parts (no code needed)
+
+Task 6 - Debugging, Step 2 and Step 3 "Explain the result"
+- Put a breakpoint on the line "double buggyPercentage = marks / total * 100;", press F5,
+  enter 85 for marks and 100 for total, then press F10 to step line by line.
+- Inspect the values in the Locals / Watch window: buggyPercentage is 0, correctPercentage is 85.
+- Why: marks / total divides two int values, so the fraction is thrown away before * 100.
+  85 / 100 = 0, then 0 * 100 = 0.
+- Fix: cast one operand to double BEFORE dividing: (double)marks / total * 100.
+- The buggy line is kept on purpose in Program.cs, as the sheet says.
+
+Task 7 - Research activity (choose one option, write a paragraph or two with examples and sources)
+- Option A: how constructors help software development - object initialization,
+  code reliability, maintainability - plus at least three real-world use cases.
+- Option B: pick one OOP principle (Encapsulation, Inheritance, Abstraction, Polymorphism),
+  explain it, how classes and objects relate to it, and give at least two examples.
+- Suggested sources: Microsoft Learn pages on classes and objects, constructors, and OOP;
+  Week 4 Lecture Notes.
